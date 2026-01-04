@@ -1,0 +1,24 @@
+Date: 2026-01-04
+Time: 20:33
+Day: 004 / 365
+Mood: 8/10
+Energy: Great
+
+Summary:
+It was a quite good day, got to rest for a while 
+
+What happened:
+- Coded more than 3 hours (JS practice, coding projects, typescript learning)
+- Did home training (Some calisthenics)
+- Went to work
+- Drawed many stuff
+
+Thoughts:
+Today i got to realize one thing by remembering what i sacrificed in the past "I will destroy your dream, to achieve mine." 
+
+Evidence:
+Physical item: Yes
+Git commit: Yes
+
+Tomorrow:
+Show up again. Nothing more (prob).
