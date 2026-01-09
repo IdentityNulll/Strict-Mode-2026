@@ -1,0 +1,25 @@
+Date: 2026-01-09
+Time: 22:43
+Day: 009 / 365
+Mood: 10/10
+Energy: Good
+
+Summary:
+It is better than those other past 2 days 
+
+What happened:
+- Coded more than 2 hours ( JS, React revising, TS Learning)
+- Did home training (Some calisthenics, prob learned L sit)
+- Went to work
+- Practiced Drawing
+- Learning editing
+
+Thoughts:
+I hate winter more than I like it. Those worries, being scolded by parents surparass that of feeling alive.
+
+Evidence:
+Physical item: Yes
+Git commit: Yes
+
+Tomorrow:
+Show up again. Nothing more (prob).
