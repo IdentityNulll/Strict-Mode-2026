@@ -1,0 +1,24 @@
+Date: 2026-01-10
+Time: 22:00
+Day: 010 / 365
+Mood: 9/10
+Energy: Good
+
+Summary:
+Well i did do good, but it kinda feels like a rest day
+
+What happened:
+- Coded more than 2 hours ( JS, React revising, TS Learning)
+- Did home training (Some calisthenics, did an L sit)
+- Went to work
+- Learning editing
+
+Thoughts:
+It got wabi-sabi right?
+
+Evidence:
+Physical item: Yes
+Git commit: Yes
+
+Tomorrow:
+Show up again. Nothing more (prob).
