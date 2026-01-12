@@ -1,0 +1,23 @@
+Date: 2026-01-12
+Time: 18:57
+Day: 012 / 365
+Mood: 5/10
+Energy: Bad
+
+Summary:
+I am so drained and basically i am going to sleep rn, do not know when i will wake up but i shall do something when i wake up i promise
+
+What happened:
+- Went to school
+- Went to work
+- Learned TypeScript
+
+Thoughts:
+So tired.
+
+Evidence:
+Physical item: Nope
+Git commit: Yes
+
+Tomorrow:
+Show up again. Nothing more (prob).
