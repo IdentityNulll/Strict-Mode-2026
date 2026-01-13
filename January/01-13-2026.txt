@@ -1,0 +1,24 @@
+Date: 2026-01-13
+Time: 21:03
+Day: 013 / 365
+Mood: 9/10
+Energy: Medium
+
+Summary:
+Ngl it was a bad day, i got my salary and planned more things 
+
+What happened:
+- Went to school
+- Went to work
+- Learned TypeScript
+- Trained for a while (calisthenics, basic training)
+
+Thoughts:
+"That is not how push-ups are done." - by my teacher
+
+Evidence:
+Physical item: Yes
+Git commit: Yes
+
+Tomorrow:
+Show up again. Nothing more (prob).
